@@ -1,0 +1,19 @@
+{
+  "name": "messenger-order-bot",
+  "version": "1.0.0",
+  "description": "Facebook Messenger chatbot for automated order-taking",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": ["messenger", "chatbot", "facebook", "order"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "nodemailer": "^6.9.0"
+  }
+}
